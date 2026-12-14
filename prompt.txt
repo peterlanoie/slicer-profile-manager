@@ -1,0 +1,5 @@
+
+Read the tech-spec.md file that defines the technical specification for a program to write.
+
+Use the "C:\Users\Peter\AppData\Roaming\Snapmaker_Orca" as an example folder for a slicer version to get familiar with the folder structure that needs to be read and written to in the program.
+
